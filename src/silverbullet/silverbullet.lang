@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the SilverBullet TOS 7 Docker application.
+# File name MUST be: silverbullet.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet 是一款开源的 Markdown 笔记应用和个人知识库。笔记以纯 Markdown 文件的形式保存在一个文件夹（称为“space”）中，因此数据始终属于你，没有锁定。基于 SilverBullet 官方 Docker 镜像（MIT 许可证）打包。单个容器运行，space 保存在挂载的数据文件夹中，重启后依然保留。没有默认账户：服务器首次以空数据文件夹启动时，网页界面中的设置向导会创建第一个账户。服务器以数据文件夹所有者的身份运行（可在配置中设置 PUID 和 PGID 以固定用户）。镜像内置 Chromium，用于 Runtime API。"
+
+[zh-hk]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet 是一款開源的 Markdown 筆記應用和個人知識庫。筆記以純 Markdown 檔案的形式保存在一個資料夾（稱為「space」）中，因此資料始終屬於你，沒有鎖定。基於 SilverBullet 官方 Docker 映像（MIT 授權）打包。單個容器運行，space 保存在掛載的資料資料夾中，重新啟動後依然保留。沒有預設帳戶：伺服器首次以空資料資料夾啟動時，網頁介面中的設定精靈會建立第一個帳戶。伺服器以資料資料夾擁有者的身份運行（可在設定中設定 PUID 和 PGID 以固定用戶）。映像內置 Chromium，用於 Runtime API。"
+
+[en-us]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet is an open-source Markdown note-taking application and personal knowledge base. Notes are stored as plain Markdown files in a folder (a \"space\"), so your data stays yours with no lock-in. Packaged from the official SilverBullet Docker image (MIT license). It runs in a single container; the space lives in the mounted data folder and persists across restarts. There is no default account: the first time the server starts with an empty data folder, a setup wizard in the web UI creates the first account. The server runs as the owner of the data folder (set PUID and PGID in the configuration to run as a fixed user). The image includes Chromium for the Runtime API."
+
+[ko-kr]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet은 오픈소스 Markdown 노트 앱이자 개인 지식 베이스입니다. 노트는 폴더(「space」) 안에 일반 Markdown 파일로 저장되므로, 데이터가 온전히 당신의 것이며 종속되지 않습니다. 공식 SilverBullet Docker 이미지(MIT 라이선스)를 기반으로 패키징되었습니다. 단일 컨테이너로 동작하며, space는 마운트된 데이터 폴더에 저장되어 재시작 후에도 유지됩니다. 기본 계정은 없습니다. 빈 데이터 폴더로 서버를 처음 시작하면 웹 UI의 설정 마법사가 첫 계정을 만듭니다. 서버는 데이터 폴더 소유자로 실행됩니다(고정 사용자로 실행하려면 설정에서 PUID와 PGID를 지정하세요). 이미지는 Runtime API용 Chromium을 포함합니다."
+
+[ja-jp]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet はオープンソースの Markdown ノートアプリ／個人知識ベースです。ノートはフォルダ（「space」）の中に素の Markdown ファイルとして保存されるため、データはあなたのもので、ロックインがありません。公式 SilverBullet Docker イメージ（MIT ライセンス）を基にパッケージ化しました。単一コンテナで動作し、space はマウントされたデータフォルダに保存されて再起動後も残ります。既定のアカウントはありません。空のデータフォルダでサーバーを初めて起動すると、Web UI のセットアップウィザードが最初の アカウントを作成します。サーバーはデータフォルダの所有者として実行されます（固定ユーザーで実行するには設定で PUID と PGID を指定してください）。イメージには Runtime API 用の Chromium が含まれています。"
+
+[de-de]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet ist eine Open-Source-Anwendung für Markdown-Notizen und eine persönliche Wissensdatenbank. Notizen werden als einfache Markdown-Dateien in einem Ordner (einem „Space“) gespeichert, sodass Ihre Daten Ihnen gehören und es keine Bindung gibt. Paketiert aus dem offiziellen SilverBullet-Docker-Image (MIT-Lizenz). Läuft in einem einzigen Container; der Space liegt im eingehängten Datenordner und bleibt nach Neustarts erhalten. Es gibt kein Standardkonto: Wenn der Server zum ersten Mal mit einem leeren Datenordner startet, legt ein Einrichtungsassistent in der Web-UI das erste Konto an. Der Server läuft als Eigentümer des Datenordners (legen Sie PUID und PGID in der Konfiguration fest, um als fester Benutzer zu laufen). Das Image enthält Chromium für die Runtime API."
+
+[fr-fr]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet est une application open source de prise de notes Markdown et une base de connaissances personnelle. Les notes sont stockées sous forme de fichiers Markdown ordinaires dans un dossier (un « space »), donc vos données restent à vous, sans verrouillage. Package créé à partir de l'image Docker officielle de SilverBullet (licence MIT). Il fonctionne dans un seul conteneur ; le space vit dans le dossier de données monté et persiste après les redémarrages. Il n'y a pas de compte par défaut : la première fois que le serveur démarre avec un dossier de données vide, un assistant de configuration dans l'interface web crée le premier compte. Le serveur s'exécute en tant que propriétaire du dossier de données (définissez PUID et PGID dans la configuration pour l'exécuter en tant qu'utilisateur fixe). L'image inclut Chromium pour la Runtime API."
+
+[it-it]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet è un'applicazione open source per prendere appunti in Markdown e una base di conoscenza personale. Le note sono archiviate come semplici file Markdown in una cartella (uno \"space\"), quindi i tuoi dati restano tuoi, senza vincoli. Pacchetto basato sull'immagine Docker ufficiale di SilverBullet (licenza MIT). Funziona in un unico container; lo space risiede nella cartella dati montata e persiste dopo i riavvii. Non c'è un account predefinito: la prima volta che il server si avvia con una cartella dati vuota, una procedura guidata nell'interfaccia web crea il primo account. Il server viene eseguito come proprietario della cartella dati (imposta PUID e PGID nella configurazione per eseguirlo come utente fisso). L'immagine include Chromium per la Runtime API."
+
+[es-es]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet es una aplicación de código abierto para tomar notas en Markdown y una base de conocimiento personal. Las notas se guardan como archivos Markdown normales en una carpeta (un «space»), así que tus datos siguen siendo tuyos, sin bloqueo. Empaquetado a partir de la imagen Docker oficial de SilverBullet (licencia MIT). Funciona en un solo contenedor; el space vive en la carpeta de datos montada y persiste tras los reinicios. No hay cuenta predeterminada: la primera vez que el servidor arranca con una carpeta de datos vacía, un asistente de configuración en la interfaz web crea la primera cuenta. El servidor se ejecuta como propietario de la carpeta de datos (define PUID y PGID en la configuración para ejecutarlo como un usuario fijo). La imagen incluye Chromium para la Runtime API."
+
+[hu-hu]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "A SilverBullet nyílt forráskódú Markdown jegyzetalkalmazás és személyes tudásbázis. A jegyzetek sima Markdown fájlokként tárolódnak egy mappában (egy „space”-ben), így az adatok a tieid maradnak, kötöttség nélkül. A hivatalos SilverBullet Docker-kép (MIT licenc) alapján csomagolva. Egyetlen tárolóban fut; a space a csatlakoztatott adatmappában él, és újraindítás után is megmarad. Nincs alapértelmezett fiók: amikor a szerver először üres adatmappával indul, egy beállító varázsló a webes felületen létrehozza az első fiókot. A szerver az adatmappa tulajdonosaként fut (a PUID és PGID beállításával a konfigurációban rögzített felhasználóként futtatható). A kép tartalmazza a Chromiumot a Runtime API-hoz."
+
+[pl-pl]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet to aplikacja do robienia notatek w Markdown oraz osobista baza wiedzy o otwartym kodzie źródłowym. Notatki są przechowywane jako zwykłe pliki Markdown w folderze (tzw. „space”), więc Twoje dane pozostają Twoje, bez uzależnienia. Spakietowana z oficjalnego obrazu Docker SilverBullet (licencja MIT). Działa w jednym kontenerze; space znajduje się w zamontowanym folderze danych i przetrwa ponowne uruchomienia. Nie ma domyślnego konta: przy pierwszym uruchomieniu serwera z pustym folderem danych kreator konfiguracji w interfejsie webowym utworzy pierwsze konto. Serwer działa jako właściciel folderu danych (ustaw PUID i PGID w konfiguracji, aby działał jako stały użytkownik). Obraz zawiera Chromium dla Runtime API."
+
+[tr-tr]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet, açık kaynaklı bir Markdown not alma uygulaması ve kişisel bilgi tabanıdır. Notlar, bir klasörde (bir “space”) düz Markdown dosyaları olarak saklanır, bu nedenle verileriniz sizde kalır ve kilitlenme olmaz. Resmî SilverBullet Docker görüntüsünden (MIT lisansı) paketlenmiştir. Tek bir kapsayıcıda çalışır; space, bağlı veri klasöründe yaşar ve yeniden başlatmalardan sonra da kalır. Varsayılan hesap yoktur: sunucu boş bir veri klasörüyle ilk kez başladığında, web arayüzündeki kurulum sihirbazı ilk hesabı oluşturur. Sunucu, veri klasörünün sahibi olarak çalışır (sabit bir kullanıcı olarak çalıştırmak için yapılandırmada PUID ve PGID ayarlayın). Görüntü, Runtime API için Chromium içerir."
+
+[ru-ru]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet — это open-source приложение для заметок в Markdown и личная база знаний. Заметки хранятся как обычные Markdown-файлы в папке (в «space»), поэтому ваши данные остаются вашими, без привязки. Собран из официального Docker-образа SilverBullet (лицензия MIT). Работает в одном контейнере; space живёт в смонтированной папке данных и сохраняется после перезапусков. Учётной записи по умолчанию нет: при первом запуске сервера с пустой папкой данных мастер настройки в веб-интерфейсе создаёт первую учётную запись. Сервер работает от имени владельца папки данных (задайте PUID и PGID в конфигурации, чтобы запускать его от фиксированного пользователя). Образ включает Chromium для Runtime API."
+
+[pt-pt]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "O SilverBullet é uma aplicação open source para tomar notas em Markdown e uma base de conhecimento pessoal. As notas são guardadas como ficheiros Markdown normais numa pasta (um «space»), por isso os seus dados continuam a ser seus, sem bloqueio. Empacotado a partir da imagem Docker oficial do SilverBullet (licença MIT). Funciona num único contentor; o space vive na pasta de dados montada e persiste após reinícios. Não há conta predefinida: da primeira vez que o servidor arranca com uma pasta de dados vazia, um assistente de configuração na interface web cria a primeira conta. O servidor corre como proprietário da pasta de dados (defina PUID e PGID na configuração para o executar como um utilizador fixo). A imagem inclui o Chromium para a Runtime API."
+
+[cs-cz]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet je open-source aplikace pro psaní poznámek v Markdownu a osobní znalostní báze. Poznámky se ukládají jako prosté soubory Markdown ve složce (ve „space“), takže vaše data zůstávají vaše, bez uzamčení. Zabalen z oficiálního Docker obrazu SilverBullet (licence MIT). Běží v jediném kontejneru; space žije v připojené datové složce a přetrvá i po restartech. Neexistuje žádný výchozí účet: při prvním spuštění serveru s prázdnou datovou složkou vytvoří průvodce nastavením ve webovém rozhraní první účet. Server běží jako vlastník datové složky (nastavte PUID a PGID v konfiguraci, aby běžel jako pevný uživatel). Obraz obsahuje Chromium pro Runtime API."
+
+[da-dk]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet er en open source-app til Markdown-noter og en personlig vidensbase. Noter gemmes som almindelige Markdown-filer i en mappe (et »space«), så dine data forbliver dine, uden binding. Pakket fra det officielle SilverBullet Docker-image (MIT-licens). Kører i én enkelt container; space'et bor i den monterede datamappe og overlever genstarter. Der er ingen standardkonto: Første gang serveren starter med en tom datamappe, opretter en opsætningsguide i web-UI'en den første konto. Serveren kører som ejer af datamappen (angiv PUID og PGID i konfigurationen for at køre den som en fast bruger). Imaget indeholder Chromium til Runtime API."
+
+[nl-nl]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet is een opensource-app voor Markdown-notities en een persoonlijke kennisbank. Notities worden opgeslagen als gewone Markdown-bestanden in een map (een »space«), dus je gegevens blijven van jou, zonder lock-in. Verpakt vanuit de officiële SilverBullet Docker-image (MIT-licentie). Draait in één container; de space leeft in de gemounte datamap en blijft behouden na herstarts. Er is geen standaardaccount: de eerste keer dat de server start met een lege datamap, maakt een installatiewizard in de web-UI het eerste account aan. De server draait als eigenaar van de datamap (stel PUID en PGID in de configuratie in om als vaste gebruiker te draaien). De image bevat Chromium voor de Runtime API."
+
+[nb-no]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet er en åpen kildekode-app for Markdown-notater og en personlig kunnskapsbase. Notater lagres som vanlige Markdown-filer i en mappe (et «space»), så dataene dine forblir dine, uten innlåsing. Pakket fra det offisielle SilverBullet Docker-bildet (MIT-lisens). Kjører i én enkelt container; space-et bor i den monterte datamappen og overlever omstarter. Det finnes ingen standardkonto: Første gang serveren starter med en tom datamappe, oppretter en oppsettsveiviser i web-UI-et den første kontoen. Serveren kjører som eier av datamappen (sett PUID og PGID i konfigurasjonen for å kjøre den som en fast bruker). Bildet inneholder Chromium for Runtime API."
+
+[sv-se]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet är en öppen källkodsapp för Markdown-anteckningar och en personlig kunskapsbas. Anteckningar lagras som vanliga Markdown-filer i en mapp (ett »space«), så dina data förblir dina, utan inlåsning. Paketerad från den officiella SilverBullet Docker-avbildningen (MIT-licens). Körs i en enda container; space-et bor i den monterade datamappen och överlever omstarter. Det finns inget standardkonto: Första gången servern startar med en tom datamapp skapar en installationsguide i webb-UI:t det första kontot. Servern körs som ägare av datamappen (ange PUID och PGID i konfigurationen för att köra den som en fast användare). Avbildningen innehåller Chromium för Runtime API."
+
+[el-gr]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "Το SilverBullet είναι μια εφαρμογή ανοιχτού κώδικα για σημειώσεις Markdown και μια προσωπική βάση γνώσεων. Οι σημειώσεις αποθηκεύονται ως απλά αρχεία Markdown σε έναν φάκελο (ένα «space»), οπότε τα δεδομένα σας παραμένουν δικά σας, χωρίς δέσμευση. Συσκευασμένο από την επίσημη εικόνα Docker του SilverBullet (άδεια MIT). Λειτουργεί σε ένα μόνο container· το space βρίσκεται στον προσαρτημένο φάκελο δεδομένων και επιβιώνει από τις επανεκκινήσεις. Δεν υπάρχει προεπιλεγμένος λογαριασμός: την πρώτη φορά που ο διακομιστής ξεκινά με άδειο φάκελο δεδομένων, ένας οδηγός εγκατάστασης στο web UI δημιουργεί τον πρώτο λογαριασμό. Ο διακομιστής εκτελείται ως κάτοχος του φακέλου δεδομένων (ορίστε PUID και PGID στη διαμόρφωση για να εκτελείται ως σταθερός χρήστης). Η εικόνα περιλαμβάνει το Chromium για το Runtime API."
+
+[ro-ro]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet este o aplicație open source pentru notițe Markdown și o bază personală de cunoștințe. Notițele sunt stocate ca fișiere Markdown obișnuite într-un folder (un «space»), deci datele tale rămân ale tale, fără blocare. Împachetat din imaginea Docker oficială SilverBullet (licența MIT). Rulează într-un singur container; space-ul trăiește în folderul de date montat și persistă după reporniri. Nu există un cont implicit: prima dată când serverul pornește cu un folder de date gol, un asistent de configurare din interfața web creează primul cont. Serverul rulează ca proprietar al folderului de date (setează PUID și PGID în configurație pentru a-l rula ca utilizator fix). Imaginea include Chromium pentru Runtime API."
+
+[th-th]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet คือแอปจดโน้ต Markdown แบบโอเพนซอร์สและฐานความรู้ส่วนบุคคล โน้ตจะถูกจัดเก็บเป็นไฟล์ Markdown ธรรมดาในโฟลเดอร์ (เรียกว่า “space”) ดังนั้นข้อมูลของคุณจึงเป็นของคุณโดยไม่มีการผูกมัด บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ SilverBullet (สัญญาอนุญาต MIT) ทำงานในคอนเทนเนอร์เดียว โดย space จะอยู่ในโฟลเดอร์ข้อมูลที่เมานต์ไว้และคงอยู่หลังการรีสตาร์ต ไม่มีบัญชีเริ่มต้น ครั้งแรกที่เซิร์ฟเวอร์เริ่มทำงานด้วยโฟลเดอร์ข้อมูลที่ว่างเปล่า ตัวช่วยตั้งค่าในเว็บ UI จะสร้างบัญชีแรก เซิร์ฟเวอร์ทำงานในฐานะเจ้าของโฟลเดอร์ข้อมูล (ตั้งค่า PUID และ PGID ในการกำหนดค่าเพื่อเรียกใช้ในฐานะผู้ใช้คงที่) อิมเมจมี Chromium สำหรับ Runtime API"
+
+[vi-vn]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet là ứng dụng ghi chú Markdown mã nguồn mở và cơ sở kiến thức cá nhân. Các ghi chú được lưu dưới dạng tệp Markdown thuần túy trong một thư mục (một “space”), vì vậy dữ liệu của bạn vẫn là của bạn, không bị khóa. Được đóng gói từ image Docker chính thức của SilverBullet (giấy phép MIT). Dịch vụ chạy trong một container duy nhất; space nằm trong thư mục dữ liệu đã gắn và tồn tại sau các lần khởi động lại. Không có tài khoản mặc định: lần đầu tiên máy chủ khởi động với một thư mục dữ liệu trống, trình hướng dẫn thiết lập trong giao diện web sẽ tạo tài khoản đầu tiên. Máy chủ chạy với tư cách chủ sở hữu của thư mục dữ liệu (đặt PUID và PGID trong cấu hình để chạy với tư cách người dùng cố định). Image bao gồm Chromium cho Runtime API."
+
+[id-id]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet adalah aplikasi pencatatan Markdown sumber terbuka dan basis pengetahuan pribadi. Catatan disimpan sebagai file Markdown biasa dalam sebuah folder (sebuah \"space\"), sehingga data Anda tetap milik Anda, tanpa penguncian. Dikemas dari image Docker resmi SilverBullet (lisensi MIT). Berjalan dalam satu container; space berada di folder data yang terpasang dan tetap ada setelah restart. Tidak ada akun default: pertama kali server dijalankan dengan folder data kosong, wizard penyiapan di UI web akan membuat akun pertama. Server berjalan sebagai pemilik folder data (atur PUID dan PGID dalam konfigurasi untuk menjalankannya sebagai pengguna tetap). Image menyertakan Chromium untuk Runtime API."
+
+[ar-sa]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet is an open-source Markdown note-taking application and personal knowledge base. Notes are stored as plain Markdown files in a folder (a \"space\"), so your data stays yours with no lock-in. Packaged from the official SilverBullet Docker image (MIT license). It runs in a single container; the space lives in the mounted data folder and persists across restarts. There is no default account: the first time the server starts with an empty data folder, a setup wizard in the web UI creates the first account. The server runs as the owner of the data folder (set PUID and PGID in the configuration to run as a fixed user). The image includes Chromium for the Runtime API."
+
+[he-il]
+name = "SilverBullet"
+auth = "__PUBLISHER__"
+descript = "SilverBullet is an open-source Markdown note-taking application and personal knowledge base. Notes are stored as plain Markdown files in a folder (a \"space\"), so your data stays yours with no lock-in. Packaged from the official SilverBullet Docker image (MIT license). It runs in a single container; the space lives in the mounted data folder and persists across restarts. There is no default account: the first time the server starts with an empty data folder, a setup wizard in the web UI creates the first account. The server runs as the owner of the data folder (set PUID and PGID in the configuration to run as a fixed user). The image includes Chromium for the Runtime API."

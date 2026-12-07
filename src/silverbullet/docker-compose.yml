@@ -1,0 +1,70 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: zefhemel/silverbullet:3.0.1
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # /data is the space root: SilverBullet stores the whole
+      # space as plain Markdown files in this folder (the image's
+      # own entrypoint defaults SB_FOLDER to /data; mounting at
+      # /space is a deprecated legacy path). An empty TOS data
+      # folder starts the first-run setup wizard, and notes,
+      # settings and accounts persist here across restarts.
+      # Nothing is hidden by the mount: /data ships empty in the
+      # image.
+      - /Volume1/DockerAppData/__APP_ID__/data:/data
+    # Web UI only (the image listens on SB_PORT, default 3000,
+    # and binds 0.0.0.0 by default in the image). No other port
+    # is published (the single-port policy, same as Jenkins'
+    # agent port in #18 and OneDev's SSH port in #19).
+    ports:
+      - "18101:3000"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # SB_PORT stays at the image default 3000 (the container
+      # port in the mapping above). SB_HOSTNAME is 0.0.0.0 by
+      # default in the image, so the NAS address is served
+      # without extra settings.
+      # No SB_USER / SB_PASSWORD is set: v3 has no such env
+      # vars. There is no default account — the first boot with
+      # an empty data folder shows a setup wizard in the web UI
+      # that creates the first account (see the .lang). No
+      # baked-in secret.
+      # No PUID / PGID is set: the image's entrypoint detects
+      # the UID/GID of the /data folder owner and runs the
+      # server as that user, so permissions "just work" on a
+      # real TOS host. A user who needs a fixed UID can set
+      # PUID and PGID here.
+    # No user: line. The image runs as root by design and its
+    # own entrypoint (docker-entrypoint.sh) drops to the /data
+    # folder owner's UID/GID via su — the same reasoning as
+    # Gitea #5 / Stirling-PDF #6 / Linkding #8: do not force a
+    # user the image was not designed for. Forcing one would
+    # bypass the entrypoint's UID detection.
+    healthcheck:
+      # The image ships its own HEALTHCHECK (curl on
+      # /.instance, the endpoint that reports the running
+      # instance), repeated here with the pipeline's usual
+      # timings so the probe is visible in the package.
+      # /.instance answers 200 as soon as the server is up,
+      # before any login, so a fresh install reports healthy
+      # right away (verified live, see
+      # research/terramaster-apps-22.md). The port is written
+      # literally (3000) because compose would interpolate a
+      # $SB_PORT in this string; it is the container port, and
+      # the image default SB_PORT is 3000.
+      # SilverBullet is a single Rust binary, so it starts in
+      # seconds; the 60s start_period is still generous for a
+      # NAS-class host.
+      test: ["CMD-SHELL", "curl --fail http://localhost:3000/.instance >/dev/null || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18101
+    protocol: http
